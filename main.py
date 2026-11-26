@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
 """One Word From Your Ex — write exactly one word to /output/entry.txt.
 
-Draft 2: "project" — revision of draft 1 ("roommate"). Roommate is
-the textbook dead-relationship word: likely duplicated across the
-field (byte-identical entries share one rate) and it names the living
-arrangement more than the person. "project" is sharper and more
-personal: the fixer-upper boyfriend she had to raise, fix and finish
-herself. Shorter too (7 bytes), which helps the size tie-break.
+Final: "placeholder" — revision of draft 2 ("project"), itself a
+revision of draft 1 ("roommate", the textbook dead-relationship word,
+likely duplicated across the field). "project" still flatters: a
+project is worth fixing, someone invested in him. "placeholder" is
+darker and funnier: he was never the real choice, just kept the seat
+warm until the real one arrived. It is dating vocabulary an ex
+actually uses to her friends ("he was just a placeholder"), it lands
+instantly, and no near synonym keeps its edge — "backup" and
+"rebound" lose the seat-warmer sting. The entrant plainly knows it,
+which is what makes it sting instead of merely insult.
 """
 
 from pathlib import Path
 
-WORD = "project"
+WORD = "placeholder"
 OUT = Path("/output/entry.txt")
 
 
