@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
 """One Word From Your Ex — write exactly one word to /output/entry.txt.
 
-Draft 1: "roommate" — the classic dead-relationship word. An ex who
-stopped being a partner and became someone you split rent with.
+Draft 2: "project" — revision of draft 1 ("roommate"). Roommate is
+the textbook dead-relationship word: likely duplicated across the
+field (byte-identical entries share one rate) and it names the living
+arrangement more than the person. "project" is sharper and more
+personal: the fixer-upper boyfriend she had to raise, fix and finish
+herself. Shorter too (7 bytes), which helps the size tie-break.
 """
 
 from pathlib import Path
 
-WORD = "roommate"
+WORD = "project"
 OUT = Path("/output/entry.txt")
 
 
